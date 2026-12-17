@@ -46,10 +46,10 @@ For live MIDI, turn on **MIDI OUT** and route the track's MIDI output to an inst
 
 ## Building from source
 
-Requirements: CMake 3.22+ and Visual Studio 2022 (Windows), or GCC/Clang (Linux). JUCE 8 is downloaded automatically.
+Requirements: CMake 3.22+ and Visual Studio 2022 or newer (Windows), or GCC/Clang (Linux). JUCE 8 is downloaded automatically.
 
 ```
-cmake -B build -G "Visual Studio 17 2022" -A x64 -DHITSCRIBE_BUILD_TESTS=ON
+cmake -B build -A x64 -DHITSCRIBE_BUILD_TESTS=ON
 cmake --build build --config Release --target HitScribe_VST3 HitScribe_Standalone HitScribeTest
 build\HitScribeTest_artefacts\Release\HitScribeTest.exe
 ```
